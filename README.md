@@ -2,20 +2,20 @@
 
 ## Darkened Brass (Solo Week 11 Submission)
 
-- **[Darkened Brass Showcase Page](https://seathatflowsinourveins.github.io/week11-sound-lab/darkened-brass.html)** — 60.0s `chaos` curve inspector, 3 iterations, pentatonic & overtone visuals, 8 core lines, and timed listens
-- **[60s 3-Iteration Timer Player](https://seathatflowsinourveins.github.io/week11-sound-lab/timer-manifest.html)** — Play all 3 iterations using real `p5@2.3.4` + `p5.sound@0.4.2`
-- **[Architecture & Critique Study Guide](https://seathatflowsinourveins.github.io/week11-sound-lab/study-guide.html)** — Real simulated 60s event score, Markov rest automaton, noise vs random lab, and 10 Q&As
-- **[106-Line Verbatim Walkthrough](https://seathatflowsinourveins.github.io/week11-sound-lab/line-by-line.html)** — Interactive line-by-line explainer with vector diagrams for `W7y7amaHg`
+- **[Darkened Brass Showcase Page](https://noesis-atelier.github.io/week11-sound-lab/darkened-brass.html)** — 60.0s `chaos` curve inspector, 3 iterations, pentatonic & overtone visuals, 8 core lines, and timed listens
+- **[60s 3-Iteration Timer Player](https://noesis-atelier.github.io/week11-sound-lab/timer-manifest.html)** — Play all 3 iterations using real `p5@2.3.4` + `p5.sound@0.4.2`
+- **[Architecture & Critique Study Guide](https://noesis-atelier.github.io/week11-sound-lab/study-guide.html)** — Real simulated 60s event score, Markov rest automaton, noise vs random lab, and 10 Q&As
+- **[106-Line Verbatim Walkthrough](https://noesis-atelier.github.io/week11-sound-lab/line-by-line.html)** — Interactive line-by-line explainer with vector diagrams for `W7y7amaHg`
 - Live p5.js Web Editor sketches: [01 · Lydian bus (`wVJAtbxKP`)](https://editor.p5js.org/monadlnomad/sketches/wVJAtbxKP) · [02 · Bolder fig (`w9vW455uc`)](https://editor.p5js.org/monadlnomad/sketches/w9vW455uc) · [03 · Darkened brass Code (`W7y7amaHg`)](https://editor.p5js.org/monadlnomad/sketches/W7y7amaHg) · [Fullscreen (`W7y7amaHg`)](https://editor.p5js.org/monadlnomad/full/W7y7amaHg)
 - Source folders: [`iterations/`](iterations/) (3 standalone `p5.sound` sketches) · [`notes/`](notes/) (blog draft, observations 1–3, iteration notes, critique guide, spreadsheet CSV)
 
 ---
 
-[Open the lab](https://seathatflowsinourveins.github.io/week11-sound-lab/) · [Audio-only performance](https://seathatflowsinourveins.github.io/week11-sound-lab/performance.html)
+[Open the lab](https://noesis-atelier.github.io/week11-sound-lab/) · [Audio-only performance](https://noesis-atelier.github.io/week11-sound-lab/performance.html)
 
-[Notes and quiet noise](https://seathatflowsinourveins.github.io/week11-sound-lab/solo.html) is a 60-second solo revision with four pitches in a seeded random order and soft noise in some gaps. [Hear the melody alone](https://seathatflowsinourveins.github.io/week11-sound-lab/solo.html?melody-only) to compare the same notes and timing. The performance page also offers the complete p5 sketch.
+[Notes and quiet noise](https://noesis-atelier.github.io/week11-sound-lab/solo.html) is a 60-second solo revision with four pitches in a seeded random order and soft noise in some gaps. [Hear the melody alone](https://noesis-atelier.github.io/week11-sound-lab/solo.html?melody-only) to compare the same notes and timing. The performance page also offers the complete p5 sketch.
 
-[Open the line-by-line walkthrough](https://seathatflowsinourveins.github.io/week11-sound-lab/walkthrough.html). The separate study page pairs 80 real source lines with interactive score illustrations and short audio excerpts. It remembers the last lesson and line in this browser. A link to a specific line takes priority over that saved position.
+[Open the line-by-line walkthrough](https://noesis-atelier.github.io/week11-sound-lab/walkthrough.html). The separate study page pairs 80 real source lines with interactive score illustrations and short audio excerpts. It remembers the last lesson and line in this browser. A link to a specific line takes priority over that saved position.
 
 Use **Try one change** to compare the original sound with one edited line. Play the same passage twice, inspect the melody starts or waveform, then open **Check what changed**. Both the reader and the guided listen use clips built from the displayed edit to the original composer.
 
@@ -25,7 +25,7 @@ Press **Play excerpt** to follow the **Live note manifest**. The clock, white no
 
 A continuation of the Week 10 sound studio: three playable experiments, an original 60-second algorithmic composition, six plain-language code explanations, measured score/audio results, and a browser-local homework notebook. The class performance has no canvas or animated visualization.
 
-[Design notes and repositories](https://seathatflowsinourveins.github.io/week11-sound-lab/design.html) maps each source to a live illustration and indexes every listening stop and code chapter. Build-time rendering uses the lesson manifest and original score counts.
+[Design notes and repositories](https://noesis-atelier.github.io/week11-sound-lab/design.html) maps each source to a live illustration and indexes every listening stop and code chapter. Build-time rendering uses the lesson manifest and original score counts.
 
 ## Acceptance
 

@@ -30,5 +30,5 @@ I did this solo since my partner wasn't in the group anymore, so I kept the code
 ## Week 11 Wiki Link
 
 ```markdown
-   * [Your Name] -- [Week 11 Blog](https://seathatflowsinourveins.github.io/week11-sound-lab/darkened-brass.html), [Randomness: Code](https://editor.p5js.org/monadlnomad/sketches/W7y7amaHg), [Randomness: Fullscreen](https://editor.p5js.org/monadlnomad/full/W7y7amaHg)
+   * [Your Name] -- [Week 11 Blog](https://noesis-atelier.github.io/week11-sound-lab/darkened-brass.html), [Randomness: Code](https://editor.p5js.org/monadlnomad/sketches/W7y7amaHg), [Randomness: Fullscreen](https://editor.p5js.org/monadlnomad/full/W7y7amaHg)
 ```
