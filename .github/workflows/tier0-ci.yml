@@ -14,6 +14,29 @@ concurrency:
 permissions: {}
 
 jobs:
+  unit-tests:
+    name: Unit tests
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read # check out the code under test
+    steps:
+      - name: Harden runner (egress audit)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Use Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "22"
+      - name: Run unit tests
+        run: npm test
+
   web-creative-gate:
     name: Web-Creative & AAIF Governance Gate
     permissions:
